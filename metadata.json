@@ -1,0 +1,6 @@
+{
+  "name": "InfluRunner — Nayan Bhatt Digital Card",
+  "description": "Landscape digital business card for Nayan Bhatt at InfluRunner (Where creators, run the show) in Ahmedabad, featuring direct contact hyperlinks, vCard download, and creator services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
